@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 :root {
     --brand-light: #59b2ff;
     --brand-mid: #3487cf;
@@ -21,4 +27,9 @@
     --shape-hover: #383d42;
     --text-body: #c8cdd0;
     --text-heading: #f9f9f9;
+}
+
+body {
+    overflow: hidden;
+    background-color: var(--shape-background);
 }
