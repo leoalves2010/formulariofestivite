@@ -5,6 +5,13 @@
 }
 
 :root {
+    --font-body: "Open Sans", sans-serif;
+    --font-logo: "Leckerli One", cursive;
+    --font-header: "Baloo 2", sans-serif;
+
+    --text-logo: normal 40px/1 var(--font-logo);
+    --text: normal 16px/1 var(--font-body);
+
     --brand-light: #59b2ff;
     --brand-mid: #3487cf;
     --brand-dark: #1d6fb6;
@@ -32,4 +39,11 @@
 body {
     overflow: hidden;
     background-color: var(--shape-background);
+    font: var(--text);
+    color: var(--text-body);
+}
+
+h1,
+h2 {
+    color: var(--text-heading);
 }
