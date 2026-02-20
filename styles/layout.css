@@ -1,49 +1,36 @@
-#app {
-    display: grid;
-    grid-template-columns: 51.25% 48.75%;
-    height: 100vh;
-    overflow: hidden;
+.tela-central {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
 
-aside {
+.cartao-principal {
+    width: 100%;
+    max-width: 1280px;
+    min-height: 768px;
+    display: flex;
     overflow: hidden;
-    padding: 4rem;
-
-    & .aside-container {
-        max-width: 33rem;
-        margin-left: auto;
-
-        & header {
-            display: flex;
-            flex-direction: column;
-            padding: 40px;
-            gap: 20px;
-            background: url("../assets/Background.png") no-repeat;
-            background-size: contain;
-            height: 100vh;
-
-            & .logo {
-                font: var(--text-logo);
-                color: var(--pink);
-            }
-
-            & .headline {
-                font: 300 16px/1 var(--font-body);
-                color: var(--text-heading);
-            }
-        }
-    }
+    gap: 20px;
 }
 
-main {
-    padding: 4rem;
+.coluna-esquerda {
+    width: 35%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    background: url("../assets/Background.png") no-repeat;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+}
 
-    & .main-container {
-        max-width: 31rem;
-        padding-block: 80px;
-
-        & h1 {
-            font: 700 28px/1 var(--font-header);
-        }
-    }
+.coluna-direita {
+    width: 65%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    background-color: green;
 }
