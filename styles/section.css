@@ -1,0 +1,20 @@
+.form-section {
+    margin-bottom: 48px;
+}
+
+.form-container {
+    padding-inline: 80px;
+}
+
+.form-main-title {
+    font: 600 28px/1 var(--font-header);
+    padding-block: 80px 40px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    gap: 12px;
+    margin-bottom: 24px;
+}

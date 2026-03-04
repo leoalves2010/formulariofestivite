@@ -6,6 +6,7 @@
         <title>Formulário de Convite - Festivite</title>
 
         <link rel="stylesheet" href="/styles/index.css" />
+        <script src="https://unpkg.com/@phosphor-icons/web"></script>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
@@ -18,14 +19,85 @@
             <div class="cartao-principal">
                 <!-- Divisão da Esquerda -->
                 <aside class="coluna-esquerda">
-                    <div class="info-empresa">Coluna Esquerda (35%)</div>
+                    <div class="logo-container">
+                        <span class="icon-emoji">🎉</span>
+                        <h1 class="brand-name">Festivite</h1>
+                        <p class="tagline">
+                            Crie um convite digital para o seu evento
+                        </p>
+                    </div>
                 </aside>
 
                 <!-- Divisão da Direita -->
                 <section class="coluna-direita">
-                    <div class="info-label">Coluna Direita (65%)</div>
-                    <div class="box-placeholder">
-                        Área do Formulário e Dados
+                    <div class="form-container">
+                        <h2 class="form-main-title">Crie seu convite</h2>
+
+                        <div class="form-section">
+                            <div class="section-header">
+                                <i class="ph ph-calendar-blank"></i>
+                                <h3>Sobre o evento</h3>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="titulo">Título</label>
+                                <input
+                                    type="text"
+                                    id="titulo"
+                                    placeholder="Nome do evento"
+                                />
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="inicio">Início</label>
+                                    <input
+                                        type="text"
+                                        id="inicio"
+                                        placeholder="DD/MM/AAAA, --:--"
+                                    />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="fim">Fim</label>
+                                    <input
+                                        type="text"
+                                        id="fim"
+                                        placeholder="DD/MM/AAAA, --:--"
+                                    />
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Tipo</label>
+                                    <div class="toggle-group">
+                                        <button type="button" class="active">
+                                            <i class="ph ph-buildings"></i>
+                                            Presencial
+                                        </button>
+                                        <button type="button">
+                                            <i class="ph ph-video-camera"></i>
+                                            Online
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="local">Local</label>
+                                    <input
+                                        type="text"
+                                        id="local"
+                                        placeholder="Link ou endereço"
+                                    />
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="descricao">Descrição</label>
+                                <textarea
+                                    id="descricao"
+                                    placeholder="Escreva sobre os detalhes do evento"
+                                ></textarea>
+                            </div>
+                        </div>
                     </div>
                 </section>
             </div>

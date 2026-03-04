@@ -1,0 +1,22 @@
+.logo-container{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.icon-emoji{
+    font-size: 48px;
+    margin-bottom: 5px;
+}
+
+.brand-name{
+    font: normal 40px/1 var(--font-logo);
+    color: var(--pink);
+}
+
+.tagline {
+    font: var(--text-light);
+    color: #A8A8B3;
+    font-size: 14px;
+    line-height: 1.5;
+}

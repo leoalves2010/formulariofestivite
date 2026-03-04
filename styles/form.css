@@ -1,0 +1,66 @@
+label {
+    font: normal 14px/1 var(--font-body);
+    color: var(--text-body);
+}
+
+input,
+textarea,
+.toggle-group {
+    background-color: var(--input-base);
+    border: 1px solid var(--input-stroke);
+    border-radius: 8px;
+    height: 45px;
+    padding: 12px 16px;
+    width: 100%;
+    color: var(--input-placeholder);
+    font: normal 16px/1 var(--font-body);
+    outline: none;
+}
+
+textarea {
+    height: 120px;
+}
+
+.toggle-group {
+    padding: 5px;
+    display: flex;
+    gap: 5px;
+}
+
+.toggle-group button {
+    flex: 1;
+    background: transparent;
+    border: none;
+    font: normal 14px/1 var(--font-body);
+    color: var(--text-body);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.toggle-group button.active,
+.toggle-group button:hover {
+    font: 500 14px/1 var(--font-body);
+    background-color: var(--shape-hover);
+    border: 1px solid var(--input-stroke);
+    border-radius: 5px;
+    color: var(--text-heading);
+    & i {
+        color: var(--brand-light);
+    }
+}
+
+.form-group {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
