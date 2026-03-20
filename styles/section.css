@@ -4,6 +4,7 @@
 
 .form-container {
     padding-inline: 80px;
+    overflow: auto;
 }
 
 .form-main-title {

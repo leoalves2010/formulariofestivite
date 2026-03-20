@@ -4,6 +4,19 @@
     box-sizing: border-box;
 }
 
+::-webkit-scrollbar {
+    width: 1px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--shape-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--input-stroke);
+    border-radius: 20px;
+}
+
 :root {
     --font-body: "Open Sans", sans-serif;
     --font-logo: "Leckerli One", cursive;
@@ -50,6 +63,6 @@ h3 {
     color: var(--text-heading);
 }
 
-h3{
+h3 {
     font: 600 18px/20px var(--font-header);
 }

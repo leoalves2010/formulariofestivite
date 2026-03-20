@@ -1,0 +1,23 @@
+.color-picker {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-block: 5px 25px;
+}
+
+.color-swatch {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 7px solid var(--shape-button);
+    outline: 2px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s;
+    padding: 0;
+    position: relative;
+}
+
+.color-swatch:hover {
+    outline: 2px solid var(--brand-light);
+}

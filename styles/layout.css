@@ -1,5 +1,5 @@
 .tela-central {
-    min-height: 100vh;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,7 +9,7 @@
 .cartao-principal {
     width: 100%;
     max-width: 1280px;
-    min-height: 768px;
+    max-height: 768px;
     display: flex;
     overflow: hidden;
     gap: 20px;

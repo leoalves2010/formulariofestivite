@@ -1,0 +1,25 @@
+.theme-picker{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.theme-card{
+    display: flex;
+    min-width: 138px;
+    flex-direction: column;
+    background-color: var(--shape-button);
+    border: 1px solid var(--input-stroke);
+    padding-inline: 4px;
+    padding-block: 4px 10px;
+    border-radius: 8px;
+    align-items: center;
+    gap: 10px;
+
+    &:hover{
+        border-radius: 5px;
+        outline: 2px solid var(--brand-light);
+        cursor: pointer;
+    }
+}

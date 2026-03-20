@@ -98,6 +98,203 @@
                                 ></textarea>
                             </div>
                         </div>
+
+                        <div class="form-section">
+                            <div class="section-header">
+                                <i class="ph ph-paint-brush-broad"></i>
+                                <h3>Personalização</h3>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Cor principal</label>
+                                <div class="color-picker">
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="
+                                            background-color: var(
+                                                --brand-light
+                                            );
+                                        "
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--navy)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--purple)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--fuschia)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch active"
+                                        style="background-color: var(--pink)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--danger)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--orange)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--yellow)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--lime)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--green)"
+                                    ></button>
+                                    <button
+                                        type="button"
+                                        class="color-swatch"
+                                        style="background-color: var(--cyan)"
+                                    ></button>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Tema do evento</label>
+
+                                <div class="theme-picker">
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/aniversario.png"
+                                            alt="Aniversário"
+                                        />
+                                        <span>Aniversário</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/infantil.png"
+                                            alt="Infantil"
+                                        />
+                                        <span>Infantil</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/formatura.png"
+                                            alt="Formatura"
+                                        />
+                                        <span>Formatura</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/casamento.png"
+                                            alt="Casamento"
+                                        />
+                                        <span>Casamento</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/cha-bebe.png"
+                                            alt="Chá de bebê"
+                                        />
+                                        <span>Chá de bebê</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/cha-panela.png"
+                                            alt="Chá de panela"
+                                        />
+                                        <span>Chá de panela</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/carnaval.png"
+                                            alt="Carnaval"
+                                        />
+                                        <span>Carnaval</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/pascoa.png"
+                                            alt="Páscoa"
+                                        />
+                                        <span>Páscoa</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/sao-joao.png"
+                                            alt="São João"
+                                        />
+                                        <span>São João</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/halloween.png"
+                                            alt="Halloween"
+                                        />
+                                        <span>Halloween</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/natal.png"
+                                            alt="Natal"
+                                        />
+                                        <span>Natal</span>
+                                    </div>
+                                    <div class="theme-card">
+                                        <img
+                                            src="./assets/images/outro.png"
+                                            alt="Outro"
+                                        />
+                                        <span>Outro</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Estilo</label>
+                                    <div class="style-toggle">
+                                        <label class="switch">
+                                            <input type="checkbox" />
+                                            <span class="slider"></span>
+                                        </label>
+                                        <span>Escuro</span>
+                                    </div>
+                                </div>
+
+                                <div class="form-group" style="flex: 2">
+                                    <label>Foto de capa</label>
+                                    <div class="file-upload-wrapper">
+                                        <label
+                                            for="cover-photo"
+                                            class="btn-upload"
+                                        >
+                                            <i class="ph ph-upload-simple"></i>
+                                            Selecionar
+                                        </label>
+                                        <span class="file-name"
+                                            >Nenhum arquivo selecionado</span
+                                        >
+                                        <input
+                                            type="file"
+                                            id="cover-photo"
+                                            hidden
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </section>
             </div>
