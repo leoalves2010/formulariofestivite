@@ -1,0 +1,50 @@
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    user-select: none;
+
+    & input {
+        display: none;
+    }
+}
+
+.checkmark {
+    width: 20px;
+    height: 20px;
+    background-image: url("../assets/icons/check-gray.svg");
+    transition: 0.2s;
+}
+
+.checkbox-container input:checked ~ .checkmark {
+    background-image: url("../assets/icons/check-blue.svg");
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 48px;
+}
+
+.btn-submit {
+    background-color: var(--brand-dark);
+    color: var(--text-heading);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+}
+
+.btn-submit i {
+    font-size: 20px;
+}
